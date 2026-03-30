@@ -1,0 +1,89 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:"poppins" ,sans-serif ;
+}
+/* body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e3f2fd;
+} */
+.container{
+    display: flex;
+    max-width:400px ;
+    width:100% ;
+    margin-top: 2rem;
+    background:rgb(3, 173, 239);
+    padding: 30px;
+    box-shadow: 0 15px 25px rgba(0, 0,0 ,0.1);
+    border-radius: 12px;
+    scroll-snap-type: x mandatory;
+    overflow-x: scroll;
+    scroll-padding: 30px;
+}
+::-webkit-scrollbar{
+    height: 8px;
+
+}
+::-webkit-scrollbar-track{
+    height: 8px;
+    background: #f1f1f1;
+    border-radius: 25px;
+
+}
+::-webkit-scrollbar-thumb{
+    height: 8px;
+    background:#6e93f7 ;
+
+}
+::-webkit-scrollbar-thumb:hover{
+    background: #1842b5;
+}
+.container .card{
+    margin-right: 20px;
+    display: flex;
+    gap: 12px;
+    flex: 0 0 100%;
+    background: #fff;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    box-shadow: 0 15px 25px rgba(0, 0,0 ,0.1);
+    align-items: center;
+    scroll-snap-align: start;
+}
+
+
+.card .image{
+    height:150px ;
+    width: 150px;
+    padding: 4px;
+    background: green;
+    border-radius: 50px;
+
+}
+.image  img{
+    height:100% ;
+    width:100% ;
+    object-fit: cover;
+    border-radius: 50px;
+    border: 5px solid #fff;
+}
+.card h2{
+    margin-top:25px ;
+    color: #333;
+    font-size: 22px;
+    font-weight: 600;
+}
+.card{margin-top: 20px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #333;
+    text-align: center;
+
+}
